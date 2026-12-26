@@ -9,9 +9,9 @@ namespace Topten_ecommerce.Models
             
         }
 
-        DbSet<Product> Products { get; set; }
-        DbSet<Category> Categories { get; set; }
-        DbSet<Stock> Stocks { get; set; }
-        DbSet<Discount> Discounts { get; set; }
+        public DbSet<Product> Products { get; set; }
+        public DbSet<Category> Categories { get; set; }
+        public DbSet<Stock> Stocks { get; set; }
+        public DbSet<Discount> Discounts { get; set; }
     }
 }

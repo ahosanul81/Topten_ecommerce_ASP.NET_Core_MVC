@@ -12,8 +12,8 @@ using Topten_ecommerce.Models;
 namespace Topten_ecommerce.Migrations;
 
 [DbContext(typeof(ProductDbContext))]
-[Migration("20261225184429_ScriptA")]
-partial class _20261225184429_ScriptA
+[Migration("20261226150244_ScriptA")]
+partial class _20261226150244_ScriptA
 {
     /// <inheritdoc />
     protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -89,6 +89,10 @@ partial class _20261225184429_ScriptA
 
                 b.Property<int?>("DiscountId")
                     .HasColumnType("int");
+
+                b.Property<string>("ImageUrl")
+                    .IsRequired()
+                    .HasColumnType("nvarchar(max)");
 
                 b.Property<bool>("IsDeleted")
                     .HasColumnType("bit");

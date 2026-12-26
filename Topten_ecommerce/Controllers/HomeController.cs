@@ -1,6 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
+using Topten_ecommerce.Helper;
 using Topten_ecommerce.Models;
+using Topten_ecommerce.Models.ViewModel;
 
 namespace Topten_ecommerce.Controllers
 {
@@ -8,6 +10,7 @@ namespace Topten_ecommerce.Controllers
     {
         public IActionResult Index()
         {
+            ViewBag.User = HttpContext.Session.GetObject<LoginVM>("user");
             return View();
         }
 

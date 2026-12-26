@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace Topten_ecommerce.Migrations;
 
 /// <inheritdoc />
-public partial class _20261225184429_ScriptA : Migration
+public partial class _20261226150244_ScriptA : Migration
 {
     /// <inheritdoc />
     protected override void Up(MigrationBuilder migrationBuilder)
@@ -69,6 +69,7 @@ public partial class _20261225184429_ScriptA : Migration
                 Price = table.Column<decimal>(type: "decimal(10,2)", nullable: false),
                 DiscountId = table.Column<int>(type: "int", nullable: true),
                 StockId = table.Column<int>(type: "int", nullable: true),
+                ImageUrl = table.Column<string>(type: "nvarchar(max)", nullable: false),
                 IsDeleted = table.Column<bool>(type: "bit", nullable: false),
                 CreatedAt = table.Column<DateTime>(type: "datetime2", nullable: false),
                 UpdatedAt = table.Column<DateTime>(type: "datetime2", nullable: true)

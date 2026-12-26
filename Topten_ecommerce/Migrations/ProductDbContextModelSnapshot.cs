@@ -16,7 +16,7 @@ partial class ProductDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261225184429_ScriptA";
+    public override string LastMigrationId => "20261226181900_ScriptB";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -89,8 +89,15 @@ partial class ProductDbContextModelSnapshot : ModelSnapshot
                 b.Property<DateTime>("CreatedAt")
                     .HasColumnType("datetime2");
 
+                b.Property<string>("Description")
+                    .HasColumnType("nvarchar(max)");
+
                 b.Property<int?>("DiscountId")
                     .HasColumnType("int");
+
+                b.Property<string>("ImageUrl")
+                    .IsRequired()
+                    .HasColumnType("nvarchar(max)");
 
                 b.Property<bool>("IsDeleted")
                     .HasColumnType("bit");
